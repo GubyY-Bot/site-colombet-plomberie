@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21T12:55:43.202Z",
+  "updated": "2026-12-22T12:38:39.240Z",
   "rating": 5,
-  "count": 79,
+  "count": 81,
   "url": "https://maps.google.com/?cid=17337670525802427835&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "reviews": [
     {
@@ -12,18 +12,18 @@
       "publishTime": "2026-11-16T11:57:25.653773349Z"
     },
     {
-      "author": "Yingxin FAN",
-      "rating": 5,
-      "text": "Très bon professionnel ! Réactif, joignable et travailleur, il est également très à l’écoute et sait faire preuve de souplesse pour trouver des solutions adaptées. Il explique les choses clairement, donne de bons conseils et est très sympathique. Je recommande vivement, n’hésitez pas à le contacter pour un devis !",
-      "when": "il y a 2 semaines",
-      "publishTime": "2026-12-05T12:52:19.500603150Z"
-    },
-    {
       "author": "Yann-Yves O'Hayon-Crosby",
       "rating": 5,
       "text": "Je recommande à 200%, rapide, transparent et efficace! J'ai fait appel pour un problème d'eau chaude, il a tout de suite trouvé le problème. Aller-retour au magasin rapide, pièce trouvé et remplacé. Très bonne communication et prix correcte, je suis très content du service.",
       "when": "il y a une semaine",
       "publishTime": "2026-12-09T14:55:34.298748211Z"
+    },
+    {
+      "author": "Yingxin FAN",
+      "rating": 5,
+      "text": "Très bon professionnel ! Réactif, joignable et travailleur, il est également très à l’écoute et sait faire preuve de souplesse pour trouver des solutions adaptées. Il explique les choses clairement, donne de bons conseils et est très sympathique. Je recommande vivement, n’hésitez pas à le contacter pour un devis !",
+      "when": "il y a 2 semaines",
+      "publishTime": "2026-12-05T12:52:19.500603150Z"
     },
     {
       "author": "Laura",
