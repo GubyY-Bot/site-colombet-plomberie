@@ -98,6 +98,13 @@ section{padding:88px 0}
 .row.urg li{border-color:rgba(245,241,234,.3);color:var(--paper)}
 @media(max-width:820px){.row{grid-template-columns:44px 1fr}.row p,.row .go{grid-column:2}}
 
+/* partenaires */
+.partners{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.partner{display:block;text-decoration:none;text-align:center;padding:30px 18px;border:1px solid #B8692F;outline:1px solid #B8692F;outline-offset:-7px;background:rgba(251,246,236,.6)}
+.partner b{display:block;font-family:var(--sc);font-variant:small-caps;font-size:1.9rem;letter-spacing:.08em;color:var(--ink);line-height:1.1}
+.partner span{display:block;font-style:italic;color:var(--muted);margin-top:6px}
+.partner em{display:block;font-style:normal;font-family:var(--sc);font-variant:small-caps;letter-spacing:.08em;color:var(--copper);margin-top:12px}
+@media(max-width:760px){.partners{grid-template-columns:1fr}}
 /* work */
 .dark-sec{background:var(--ink);color:var(--paper)}
 .dark-sec .head p{color:rgba(245,241,234,.7)}
@@ -248,6 +255,20 @@ footer details p{margin-top:10px;max-width:60em}
           <p>Remplacement ou installation d'équipements neufs, avec du matériel de distributeurs professionnels (Cedeo, Richardson, Balitrand).</p>
           <a class="go" href="#contact">Devis</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="partenaires" class="alt">
+    <div class="wrap">
+      <div class="head">
+        <div><div class="eyebrow">Fournisseurs partenaires</div><h2>Un matériel choisi avec soin.</h2></div>
+        <p>Théo travaille avec des distributeurs spécialisés en plomberie et sanitaire, reconnus par les professionnels du métier.</p>
+      </div>
+      <div class="partners">
+        <a class="partner" href="https://www.cedeo.fr" target="_blank" rel="noopener"><b>Cedeo</b><span>Sanitaire, chauffage, plomberie</span><em>cedeo.fr ↗</em></a>
+        <a class="partner" href="https://www.richardson.fr" target="_blank" rel="noopener"><b>Richardson</b><span>Distributeur sanitaire &amp; chauffage</span><em>richardson.fr ↗</em></a>
+        <a class="partner" href="https://www.balitrand.fr" target="_blank" rel="noopener"><b>Balitrand</b><span>Matériaux &amp; équipements</span><em>balitrand.fr ↗</em></a>
       </div>
     </div>
   </section>
